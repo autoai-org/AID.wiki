@@ -2,7 +2,7 @@
 By accessing our software, which are provided by AutoAI.org and AICAMP.CO.,LTD, you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing the software. The materials contained in this website are protected by applicable copyright and trademark law.
 
 ## Use License
-Permission is granted to temporarily download one copy of the materials (information or software) on CVTron's website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license, you may not:
+Permission is granted to temporarily download one copy of the materials (information or software) on AutoAI/AICAMP.CO.,LTD's website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license, you may not:
 
 * modify or copy the materials;
 
@@ -26,7 +26,7 @@ In no event shall AutoAI/AICAMP.CO.,LTD or its suppliers be liable for any damag
 
 ## Accuracy of materials
 
-The materials appearing on AutoAI/AICAMP.CO.,LTD's website could include technical, typographical, or photographic errors. CVTron does not warrant that any of the materials on its website are accurate, complete or current. AutoAI/AICAMP.CO.,LTD may make changes to the materials contained on its website at any time without notice. However AutoAI/AICAMP.CO.,LTD does not make any commitment to update the materials.
+The materials appearing on AutoAI/AICAMP.CO.,LTD's website could include technical, typographical, or photographic errors. AutoAI/AICAMP.CO.,LTD does not warrant that any of the materials on its website are accurate, complete or current. AutoAI/AICAMP.CO.,LTD may make changes to the materials contained on its website at any time without notice. However AutoAI/AICAMP.CO.,LTD does not make any commitment to update the materials.
 
 ## Links
 
